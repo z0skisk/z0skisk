@@ -23,6 +23,8 @@ Running on my own VPS, because managed services are for people who sleep well at
 
 ### projects
 
+**[OLED care](https://github.com/z0skisk/oled-care)**: lightweight true-black `#000000` OLED dark mode and burn-in protection browser extension for Chromium and Firefox. `TypeScript` `Manifest V3` `esbuild`
+
 **[Little World Portfolio](https://zoskisk.com)** ([source](https://github.com/z0skisk/portfolio)) — personal homepage with blogs and projects. `Astro` `HTML/CSS/JS` `Docker`
 
 **[Pawnshop Management App](https://github.com/z0skisk/QuanLyHopDong)** — pawnshop contract management software written in Vietnamese for a real business. `C#` `SQLite` `.NET Framework` `Windows Forms`
