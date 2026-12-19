@@ -1,33 +1,38 @@
 # Viet Khoa / ZSK
 
-Vietnamese software engineer. I build for the web and occasionally break my homelab at 2am. I majored in information security and now work as a web developer, but I also self-host, run everything on my own iron, and learn by doing. Not just apps: infrastructure, tooling, whatever's interesting.
+Software engineer. I majored in information security at university and now work as a developer. I self-host my own services, learn by doing, and occasionally break my homelab at 2am.
 
 
 ### stack
 
-`TypeScript` `JavaScript` `Node.js` `C#` `.NET` `Astro` `Docker` `Git`
+`TypeScript` `JavaScript` `Node.js` `C#` `.NET` `Astro` `Docker` `Git` `Python`
 
 
 ### self-hosted stack
 
-Running on my own VPS, because managed services are for people who sleep well at night.
+Running on my own small VPS, because managed services are for people who sleep well at night. Some services may be offline at times.
 
-- **[netbird.zoskisk.com](https://netbird.zoskisk.com)** — WireGuard-based mesh VPN via Netbird
-- **Traefik** — reverse proxy routing it all together
-- **AdGuard Home** — DNS + ad/tracker blocking at the network level
-- **[auth.zoskisk.com](https://auth.zoskisk.com)** — Keycloak for identity and auth (SSO, OIDC)
+- **Netbird**: WireGuard-based mesh VPN
+- **Traefik**: reverse proxy routing it all together
+- **AdGuard Home**: DNS and network-level ad/tracker blocking
+- **Keycloak**: identity and SSO (OIDC)
+- **Truyện Tranh**: multi-user manga site with CDN caching and image optimization
 
-#### Note: some time this will be down cause my VPS is too weak, and right now I host my website manga on my VPS:
-
-- **[https://truyentranh.zoskisk.com](https://truyentranh.zoskisk.com)**: Manga page with multi user, cache CDN, database, optimizer, JSX.
 
 ### projects
 
-**[OLED care](https://github.com/z0skisk/oled-care)**: lightweight true-black `#000000` OLED dark mode and burn-in protection browser extension for Chromium and Firefox. `TypeScript` `Manifest V3` `esbuild`
+**[OLED care](https://github.com/z0skisk/oled-care)**: Chrome extension for OLED screens, with true-black `#000000` dark mode and burn-in protection. Also runs on Edge, Brave and Firefox. `TypeScript` `Manifest V3` `esbuild`
 
-**[Little World Portfolio](https://zoskisk.com)** ([source](https://github.com/z0skisk/portfolio)) — personal homepage with blogs and projects. `Astro` `HTML/CSS/JS` `Docker`
+**[Pawnshop Management App](https://github.com/z0skisk/QuanLyHopDong)**: pawnshop contract management software in Vietnamese, built for a real business. `C#` `.NET 8` `SQLite` `Windows Forms`
 
-**[Pawnshop Management App](https://github.com/z0skisk/QuanLyHopDong)** — pawnshop contract management software written in Vietnamese for a real business. `C#` `SQLite` `.NET Framework` `Windows Forms`
+**Vectorizer Search** (private, team project): similarity search for job posts and products. Open a listing, and it finds others with similar content, even when the wording is different. `Python` `FastAPI` `Node.js` `OpenSearch` `Redis` `Ollama` `Docker`
+
+- **Collect**: crawls 10+ Vietnamese job boards plus online stores, following list and company pages to pick up new listings
+- **Search**: turns each listing into a vector with a self-hosted embedding model, then finds the closest matches in OpenSearch
+- **Keep fresh**: re-crawls on a schedule, updates changed listings and removes expired ones
+- **Use**: a Chrome extension to find similar listings from the page you are viewing, and an admin dashboard to manage data and crawl jobs
+
+**[Coding Puzzles](https://github.com/z0skisk/coding-puzzles)**: CodinGame and Advent of Code solutions. `C++` `JavaScript` `TypeScript`
 
 
 ### writing
