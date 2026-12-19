@@ -35,10 +35,10 @@ Bilingual (EN/VI) posts on things I've actually had to figure out.
 
 - [API & Microservice](https://zoskisk.com/blogs/en/api-overview)
 - [What to do first when the application encounters an error](https://zoskisk.com/blogs/en/debugging-application-errors)
-- [Gitflow, Github flow, and Gitlab flow — Understanding Git Workflows](https://zoskisk.com/blogs/en/git-workflows-comparison)
+- [Gitflow, Github flow, and Gitlab flow: Understanding Git Workflows](https://zoskisk.com/blogs/en/git-workflows-comparison)
 - [Mutating an Array While Iterating Over It](https://zoskisk.com/blogs/en/mutation-collection)
 - [What is OAuth and what can it do? How does it work?](https://zoskisk.com/blogs/en/o-auth)
-- [What is OOP? — Object-Oriented Programming Explained](https://zoskisk.com/blogs/en/what-is-oop)
+- [What is OOP? Object-Oriented Programming Explained](https://zoskisk.com/blogs/en/what-is-oop)
 - [Synchronous and Asynchronous Code Flow](https://zoskisk.com/blogs/en/asynchronus-synchronus-flow)
 
 → [zoskisk.com/blogs](https://zoskisk.com/blogs)
@@ -46,6 +46,6 @@ Bilingual (EN/VI) posts on things I've actually had to figure out.
 
 ### find me
 
-- **Portfolio** — [zoskisk.com](https://zoskisk.com)
-- **GitHub** — [github.com/z0skisk](https://github.com/z0skisk)
-- **Email** — contact@zoskisk.com
+- **Portfolio**: [zoskisk.com](https://zoskisk.com)
+- **GitHub**: [github.com/z0skisk](https://github.com/z0skisk)
+- **Email**: contact@zoskisk.com
