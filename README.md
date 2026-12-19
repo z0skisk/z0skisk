@@ -2,12 +2,6 @@
 
 Software engineer. I majored in information security at university and now work as a developer. I self-host my own services, learn by doing, and occasionally break my homelab at 2am.
 
-
-### stack
-
-`TypeScript` `JavaScript` `Node.js` `C#` `.NET` `Astro` `Docker` `Git` `Python`
-
-
 ### self-hosted stack
 
 Running on my own small VPS, because managed services are for people who sleep well at night. Some services may be offline at times.
